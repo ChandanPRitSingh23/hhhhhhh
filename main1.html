@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>New Year Wish for My Shawtyyy 💖</title>
+<style>
+  :root{
+    --bg1:#120016;
+    --bg2:#2a0b2e;
+    --pink:#ff7eb6;
+    --rose:#ff4d8d;
+    --lav:#c084fc;
+    --gold:#ffd166;
+    --text:#ffffff;
+    --muted:rgba(255,255,255,.72);
+    --glass:rgba(255,255,255,.08);
+    --line:rgba(255,255,255,.16);
+  }
+
+  *{ box-sizing:border-box; }
+
+  html,body{
+    margin:0;
+    min-height:100%;
+    overflow-x:hidden;
+    font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    color:var(--text);
+    background:
+      radial-gradient(circle at 15% 10%, rgba(255,77,141,.25), transparent 35%),
+      radial-gradient(circle at 85% 20%, rgba(192,132,252,.22), transparent 38%),
+      radial-gradient(circle at 50% 100%, rgba(255,209,102,.12), transparent 40%),
+      linear-gradient(135deg, var(--bg1), var(--bg2) 55%, #16051c);
+    background-attachment: fixed;
+  }
+
+  body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    background:
+      radial-gradient(circle at 20% 30%, rgba(255,126,182,.08), transparent 30%),
+      radial-gradient(circle at 80% 70%, rgba(192,132,252,.08), transparent 30%);
+    z-index:0;
+  }
+
+  #hearts, #sparkles{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    overflow:hidden;
+    z-index:0;
+  }
+
+  .float-heart{
+    position:absolute;
+    bottom:-50px;
+    opacity:0;
+    animation-name:floatUp;
+    animation-timing-function:linear;
+    animation-iteration-count:infinite;
+    filter:drop-shadow(0 0 10px rgba(255,77,141,.55));
+  }
+
+  @keyframes floatUp{
+    0%{ transform:translateY(0) scale(.8) rotate(0deg); opacity:0; }
+    10%{ opacity:.85; }
+    100%{ transform:translateY(-115vh) scale(1.35) rotate(25deg); opacity:0; }
+  }
+
+  .sparkle{
+    position:absolute;
+    color:rgba(255,255,255,.85);
+    animation:twinkle 3s ease-in-out infinite;
+    text-shadow:0 0 12px rgba(255,209,102,.8);
+  }
+
+  @keyframes twinkle{
+    0%,100%{ opacity:.12; transform:scale(.7); }
+    50%{ opacity:.95; transform:scale(1.25); }
+  }
+
+  .screen{
+    min-height:100vh;
+    display:grid;
+    place-items:center;
+    padding:24px;
+    position:relative;
+    z-index:2;
+  }
+
+  .hidden{ display:none !important; }
+
+  .glass{
+    background:var(--glass);
+    border:1px solid var(--line);
+    border-radius:28px;
+    box-shadow:
+      0 20px 60px rgba(0,0,0,.35),
+      inset 0 1px 0 rgba(255,255,255,.12);
+    backdrop-filter:blur(16px);
+    -webkit-backdrop-filter:blur(16px);
+  }
+
+  .intro-card{
+    width:min(720px, 100%);
+    padding:42px 28px;
+    text-align:center;
+    animation:popIn .9s cubic-bezier(.2,.9,.2,1) both;
+  }
+
+  @keyframes popIn{
+    from{ opacity:0; transform:translateY(24px) scale(.96); }
+    to{ opacity:1; transform:translateY(0) scale(1); }
+  }
+
+  .tiny{
+    margin:0 0 12px;
+    letter-spacing:.22em;
+    text-transform:uppercase;
+    font-size:.72rem;
+    color:var(--gold);
+    font-weight:700;
+  }
+
+  h1{
+    margin:0;
+    font-size:clamp(2rem, 6vw, 4.2rem);
+    line-height:1.05;
+    letter-spacing:-.03em;
+  }
+
+  h1 span{
+    display:inline-block;
+    background:linear-gradient(90deg, var(--pink), var(--lav), var(--gold));
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+    filter:drop-shadow(0 0 18px rgba(255,126,182,.35));
+  }
+
+  .sub{
+    margin:18px auto 28px;
+    max-width:560px;
+    color:var(--muted);
+    font-size:1.02rem;
+    line-height:1.7;
+  }
+
+  .btn{
+    border:none;
+    cursor:pointer;
+    padding:15px 26px;
+    border-radius:999px;
+    color:#24071f;
+    font-weight:800;
+    font-size:1rem;
+    background:linear-gradient(135deg, var(--gold), var(--pink) 55%, var(--lav));
+    box-shadow:0 12px 30px rgba(255,77,141,.35);
+    transition:transform .2s ease, box-shadow .2s ease;
+  }
+
+  .btn:hover{
+    transform:translateY(-2px) scale(1.02);
+    box-shadow:0 18px 40px rgba(255,77,141,.48);
+  }
+
+  .btn:active{ transform:translateY(0) scale(.98); }
+
+  #main{
+    position:relative;
+    z-index:2;
+    width:min(1040px, 100%);
+    margin:0 auto;
+    padding:24px 18px 70px;
+  }
+
+  .tabs{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    flex-wrap:wrap;
+    margin:8px 0 26px;
+  }
+
+  .tab{
+    border:1px solid var(--line);
+    background:rgba(255,255,255,.06);
+    color:var(--muted);
+    padding:11px 18px;
+    border-radius:999px;
+    cursor:pointer;
+    font-weight:700;
+    transition:all .2s ease;
+  }
+
+  .tab:hover{ color:#fff; border-color:rgba(255,126,182,.55); }
+
+  .tab.active{
+    color:#2b0a24;
+    background:linear-gradient(135deg, var(--gold), var(--pink) 60%, var(--lav));
+    border-color:transparent;
+    box-shadow:0 10px 26px rgba(255,77,141,.25);
+  }
+
+  .tab-panel{ display:none; animation:fadeUp .45s ease both; }
+  .tab-panel.active{ display:block; }
+
+  @keyframes fadeUp{
+    from{ opacity:0; transform:translateY(14px); }
+    to{ opacity:1; transform:translateY(0); }
+  }
+
+  .hero{
+    padding:34px 26px;
+    text-align:center;
+  }
+
+  .badge{
+    display:inline-block;
+    padding:8px 14px;
+    border-radius:999px;
+    border:1px solid rgba(255,209,102,.35);
+    background:rgba(255,209,102,.1);
+    color:var(--gold);
+    font-size:.78rem;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    font-weight:800;
+    margin-bottom:18px;
+  }
+
+  .hero h2{
+    margin:0 0 14px;
+    font-size:clamp(1.7rem, 4vw, 3rem);
+    line-height:1.15;
+  }
+
+  .hero p{
+    margin:0 auto;
+    max-width:720px;
+    color:var(--muted);
+    line-height:1.8;
+    font-size:1.03rem;
+    min-height:82px;
+  }
+
+  .heart-line{
+    margin-top:22px;
+    font-size:1.35rem;
+    letter-spacing:.35em;
+    color:var(--pink);
+    animation:pulseHeart 1.8s ease-in-out infinite;
+  }
+
+  @keyframes pulseHeart{
+    0%,100%{ transform:scale(1); opacity:.85; }
+    50%{ transform:scale(1.12); opacity:1; }
+  }
+
+  .big-love{
+    margin:26px auto 4px;
+    font-size:clamp(1.7rem, 5.5vw, 3.4rem);
+    font-weight:900;
+    letter-spacing:.02em;
+    line-height:1.1;
+    background:linear-gradient(90deg, var(--gold), var(--pink), var(--lav), var(--gold));
+    background-size:300% 100%;
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+    filter:drop-shadow(0 0 22px rgba(255,77,141,.45));
+    animation:loveShine 4s linear infinite, lovePulse 2.2s ease-in-out infinite;
+  }
+
+  @keyframes loveShine{
+    0%{ background-position:0% 50%; }
+    100%{ background-position:300% 50%; }
+  }
+
+  @keyframes lovePulse{
+    0%,100%{ transform:scale(1); }
+    50%{ transform:scale(1.04); }
+  }
+
+  .grid-2{
+    display:grid;
+    grid-template-columns:repeat(2, minmax(0,1fr));
+    gap:16px;
+    margin-top:16px;
+  }
+
+  .mini{
+    padding:22px;
+    line-height:1.7;
+    color:var(--muted);
+    white-space:pre-line;
+  }
+
+  .mini strong{
+    display:block;
+    color:#fff;
+    margin-bottom:8px;
+    font-size:1.05rem;
+  }
+
+  .section-card{
+    padding:30px 24px;
+  }
+
+  .section-card h2{
+    margin:0 0 8px;
+    font-size:clamp(1.5rem, 3.5vw, 2.2rem);
+  }
+
+  .section-card .lead{
+    margin:0 0 22px;
+    color:var(--muted);
+    line-height:1.7;
+  }
+
+  .letter-body{
+    color:var(--muted);
+    line-height:1.9;
+    font-size:1.02rem;
+  }
+
+  .letter-body p{ margin:0 0 16px; }
+
+  .letter-body .salutation{
+    color:#fff;
+    font-size:1.3rem;
+    font-weight:800;
+    margin-bottom:18px;
+  }
+
+  .letter-body .signature{
+    color:var(--pink);
+    font-weight:800;
+    margin-top:24px;
+    font-size:1.1rem;
+  }
+
+  .surprise{
+    text-align:center;
+  }
+
+  .qr-card{
+    display:inline-grid;
+    gap:10px;
+    place-items:center;
+    border:none;
+    cursor:pointer;
+    padding:14px;
+    border-radius:22px;
+    background:#fff;
+    box-shadow:0 20px 50px rgba(0,0,0,.35);
+    transition:transform .25s ease, box-shadow .25s ease;
+  }
+
+  .qr-card:hover{
+    transform:translateY(-4px) scale(1.02) rotate(-1deg);
+    box-shadow:0 26px 60px rgba(255,77,141,.3);
+  }
+
+  .qr-card.opened{
+    transform:scale(.96) rotate(1deg);
+  }
+
+  .qr-grid{
+    display:grid;
+    grid-template-columns:repeat(21, 1fr);
+    gap:1px;
+    width:min(270px, 70vw);
+    aspect-ratio:1;
+    padding:10px;
+    background:#fff;
+    border-radius:14px;
+  }
+
+  .qr-cell{
+    background:#fff;
+    border-radius:1px;
+  }
+
+  .qr-cell.on{
+    background:#1b0b20;
+  }
+
+  .qr-label{
+    color:#2a0b2e;
+    font-weight:800;
+    font-size:.82rem;
+    letter-spacing:.04em;
+  }
+
+  .reveal{
+    margin-top:24px;
+    padding:24px;
+    border-radius:22px;
+    border:1px solid rgba(255,126,182,.35);
+    background:linear-gradient(135deg, rgba(255,77,141,.12), rgba(192,132,252,.12));
+    animation:popIn .55s ease both;
+  }
+
+  .reveal h3{
+    margin:0 0 10px;
+    font-size:1.45rem;
+  }
+
+  .reveal p{
+    margin:0 auto;
+    max-width:620px;
+    color:var(--muted);
+    line-height:1.8;
+  }
+
+  .surprise-photo{
+    display:block;
+    width:min(100%, 360px);
+    margin:22px auto 0;
+    border-radius:22px;
+    border:3px solid rgba(255,126,182,.6);
+    box-shadow:0 18px 50px rgba(255,77,141,.35), 0 0 0 6px rgba(255,255,255,.06);
+    object-fit:cover;
+  }
+
+  .photo-caption{
+    margin-top:12px;
+    color:var(--pink);
+    font-weight:700;
+    font-size:.95rem;
+  }
+
+  .big-heart{
+    width:92px;
+    height:92px;
+    background:var(--rose);
+    position:relative;
+    transform:rotate(-45deg);
+    margin:34px auto 10px;
+    animation:beat 1s ease-in-out infinite;
+    box-shadow:0 0 40px rgba(255,77,141,.55);
+  }
+
+  .big-heart::before,
+  .big-heart::after{
+    content:"";
+    position:absolute;
+    width:92px;
+    height:92px;
+    background:var(--rose);
+    border-radius:50%;
+  }
+
+  .big-heart::before{ top:-46px; left:0; }
+  .big-heart::after{ left:46px; top:0; }
+
+  @keyframes beat{
+    0%,100%{ transform:rotate(-45deg) scale(1); }
+    50%{ transform:rotate(-45deg) scale(1.09); }
+  }
+
+  .confetti-piece{
+    position:fixed;
+    top:50%;
+    left:50%;
+    width:10px;
+    height:14px;
+    border-radius:2px;
+    pointer-events:none;
+    z-index:99;
+    animation:confettiFly 1.8s ease-out forwards;
+  }
+
+  @keyframes confettiFly{
+    0%{ transform:translate(0,0) rotate(0deg); opacity:1; }
+    100%{ transform:translate(var(--tx), var(--ty)) rotate(var(--rot)); opacity:0; }
+  }
+
+  @media (max-width: 720px){
+    .grid-2{ grid-template-columns:1fr; }
+    .intro-card{ padding:34px 20px; }
+    .hero{ padding:28px 18px; }
+    .section-card{ padding:24px 18px; }
+  }
+</style>
+</head>
+<body>
+
+<div id="hearts"></div>
+<div id="sparkles"></div>
+
+<section id="intro" class="screen">
+  <div class="glass intro-card">
+    <p class="tiny">2027</p>
+    <h1>Happy New Year, <span>Meri Shawtyyy</span> 🧿🤍</h1>
+    <p class="sub">
+      Ek chhota sa surprise, sirf tumhare liye and kuch baatein ..
+    </p>
+    <button id="startBtn" class="btn">Open My Wish ✨</button>
+  </div>
+</section>
+
+<main id="main" class="hidden">
+  <nav class="tabs" aria-label="Wish sections">
+    <button class="tab active" data-tab="wish">Wish</button>
+    <button class="tab" data-tab="farmaish">Farmaish</button>
+    <button class="tab" data-tab="letter">Letter</button>
+    <button class="tab" data-tab="surprise">Surprise</button>
+  </nav>
+
+  <section id="wish" class="tab-panel active">
+    <div class="glass hero">
+      <div class="badge">New Year Wish</div>
+      <h2 id="typeTitle"></h2>
+      <p id="typeText"></p>
+      <div class="heart-line">♡ ♡ ♡</div>
+      <div class="big-love">Luvvvv uuuu babyyyyyyyy 💗</div>
+    </div>
+
+    <div class="grid-2">
+      <div class="glass mini">
+        <strong>Meri Wish 🥂</strong>
+        Naya saal tumhare saath shuru ho raha hai, aur shayad isse khoobsurat shuruaat ho hi nahi sakti.
+        Tum meri smile ka reason ho, mera sukoon ho aur meri favourite person bhi. 🤍
+
+        Pata nahi itne kam waqt mein tum itni khaas kaise ban gayi.
+        Bas ek chhoti si khwahish hai ki jaise iss saal ki shuruaat tumhare
+        saath ho rahi hai, waise hi aane wale har saal ki bhi ho. 🫶🏻♾️
+      </div>
+      <div class="glass mini">
+        <strong>Mera Promise 💗</strong>
+        Babyyy, mujhe pata hai ki relationship mein kuch cheezon ka tujhe bohot darr
+        hai aur tu kabhi nahi chahti ki woh sab tere saath ho. Mera
+        tujhse promise hai ki main kabhi aisa kuch nahi karunga jisse
+        tera bharosa toote. Teri feelings ki hamesha respect karunga aur tujhe samajhne ki koshish karunga.
+
+        And in the end, bas itna yaad rakhna, chahe situation kaisi bhi ho,
+        main hamesha tere saath khada rahunga. Tera hoon aur tera hi rahunga, babyyyy. 🫶🏻♾️
+      </div>
+    </div>
+  </section>
+
+  <section id="farmaish" class="tab-panel">
+    <div class="glass section-card">
+      <h2>Meri Farmaish 💌</h2>
+      <p class="lead">
+        Ye meri farmaish hai..
+      </p>
+
+      <div class="letter-body">
+        <p>
+          Kuch Chhoti Chhoti Baatein Jo Main Tujhse Kehna Chahta Hoon 💗
+
+Dekh yrrr, main andar se abhi bhi ek chhota sa baccha hoon. Face se lagta nahi hoon, but hoon main. Jaldi naraz bhi ho jaata hoon aur jaldi maan bhi jaata hoon. Waise tujhe ek short trick batayi thi maine ki mujhe kaise manana hai. Aur haan, ek aur baat, rota bhi bohot hoon main. 🥹
+
+Mujhe achha lagega agar tu mujhe roz subah uthaye, class jaane ke liye bole aur jis din class na jaun, thoda daante bhi. Thoda sa haq jataya kar mujhpar. Kabhi main baat na kar raha hoon toh bolna, “Chal, ab mujhse baat kar.” Aur kabhi bahar jaane ka mann na ho toh apne tareeke se mana lena.
+
+Mujhe hug karna bohot pasand hai, but main kabhi initiate nahi karta because meri fatt ti hai yrrr. 😭 Jab apan milenge aur main sharma raha hounga, toh tu khud hi mujhe hug kar lena. Aur haan, jab bhi milenge, ek hug toh banta hai naaa. 🫂
+
+“Kahan hai tu?”, “Kya kar raha hai?”, “Main tera wait karungi, tu free hokar message karna.” Yeh chhoti chhoti baatein mujhe bohot achhi lagti hain, kasam se yrrr. Mujhe achha lagega agar tu mujhe lekar thodi si possessive ho, thoda haq jataye, meri life mein interest le aur jo bhi tere mann mein ho, mujhse khulkar poochhe.
+
+Aur haan, mujhe teri daily face snaps bohot pasand aayengi. Chalte chalte mera haath pakad lena, baar baar mujhe “I love you” bolna, mere phone se apni pictures click karna aur kabhi kabhi hum dono ki bhi. Waise main pictures click nahi karwata, but tere saath shayad yeh aadat bhi badal jaaye. 🤍
+
+Yeh sab baatein aaj tujhe bata raha hoon, kyunki shayad dobara itni himmat na kar paun. Subah ke 5 baj rahe hain aur literally ro raha hoon main, tere liye yeh sab banate hue. Pata nahi kyun itna emotional ho gaya hoon.
+
+Bas itni si khwahishein hain meri. Tu jaisi hai, mujhe waise hi bohot achhi lagti hai. Baaki tu samajhdaar hai hi, samajh jaayegi. 🥹❤️
+
+And in the end…
+Luvvvvvv youuuuu sooooo muchhhhh babyyyyyyy! 🫶🏻♾️
+Happy New Year Once Again, My Favourite Person. 💗
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="letter" class="tab-panel">
+    <div class="glass section-card">
+      <h2>Ek Bada Sa Letter, Tumhare Liye 💗</h2>
+      <p class="lead">Ye letter dil se likha hai🥹</p>
+
+      <div class="letter-body">
+        <p class="salutation">Meri Shawtyyy 💗</p>
+
+        <p>
+          Kya likhun tumhare baare mein? Sach kahun toh tumhare liye words kam pad jaate hain.
+          Tum meri life mein aisi ho jaise kisi dull din mein suddenly sunshine aa jaaye.
+          Tumhari hasi meri favourite hai, tumhari baatein meri favourite playlist,
+          aur tumhara saath meri favourite jagah.
+        </p>
+
+        <p>
+         Tumse jab bhi baat hoti hai na, toh sab kuch thoda simple, thoda peaceful aur thoda beautiful
+         lagta hai. Tum meri peace ho aur meri excitement bhi. Tumse baat karte waqt main bina filter ke
+         has sakta hoon, bina kisi reason ke pagal ho sakta hoon aur bina kisi hesitation ke apni feelings
+         bata sakta hoon. Kabhi mile bhi nahi hain, phir bhi itna apnapan sa lagta hai tumse. 🤍
+        </p>
+
+        <p>
+          Is New Year pe main tumhe sirf wish nahi karna chahta — main tumhe promise karna chahta hoon.
+          Promise ki is saal  main tumhari heee sununga, tumhe samjhne ki koshish karunga,
+          tumhare sapno ke saath khada rahunga, aur tumhari chhoti chhoti baatein yaad rakhunga.
+          Tumhari smile ka reason banna mera favourite kaam hai, aur main chahta hoon ye kaam
+          saal bhar, aur uske baad bhi, continue rahe.
+        </p>
+
+        <p>
+        </p>
+
+        <p>
+          Happy New Year, meri Shawtyyy. Naya saal tumhare saath shuru ho raha hai,
+          aur yehi meri sabse badi wish hai. 🥂✨ Luvvvvv u soooo muchhhh babyyyyyyyy🧿🤍
+        </p>
+
+        <p class="signature">Tumhara, hamesha 💖</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="surprise" class="tab-panel">
+    <div class="glass section-card surprise">
+      <h2>Final Surprise 🎁</h2>
+      <p class="lead">
+        Ye QR jaisa dikhta hai, but asli QR nahi — bas tumhare liye ek hidden message.
+        Tap karo aur decode karo. 😌
+      </p>
+
+      <button id="qrCard" class="qr-card" aria-label="Open hidden surprise">
+        <div id="qrGrid" class="qr-grid"></div>
+        <span class="qr-label">Tap to decode 💗</span>
+      </button>
+
+      <div id="surpriseReveal" class="reveal hidden">
+        <h3>Decoded Message 💖</h3>
+        <p>
+          Surprise ye hai ki tum meri favourite person ho — not just this year,
+          but har saal. Tumhare saath har naya saal thoda aur special lagega.
+          Bas tumhari smile banaye rakhna, baaki sab main sambhal lunga. 🥹💗
+        </p>
+
+        <img class="surprise-photo" src="shawtyyy.jpeg" alt="Meri Shawtyyy 💗" />
+        <p class="photo-caption">Meri favourite person 🧿🤍</p>
+
+        <div class="big-heart" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script>
+  /* ---------- Floating hearts ---------- */
+  const heartsBox = document.getElementById('hearts');
+  const heartChars = ['💗', '💖', '💘', '♡', '❤️', '✨'];
+
+  for (let i = 0; i < 30; i++) {
+    const h = document.createElement('span');
+    h.className = 'float-heart';
+    h.textContent = heartChars[Math.floor(Math.random() * heartChars.length)];
+    h.style.left = Math.random() * 100 + 'vw';
+    h.style.fontSize = (14 + Math.random() * 24) + 'px';
+    h.style.animationDuration = (9 + Math.random() * 13) + 's';
+    h.style.animationDelay = (-Math.random() * 20) + 's';
+    heartsBox.appendChild(h);
+  }
+
+  /* ---------- Sparkles ---------- */
+  const sparkleBox = document.getElementById('sparkles');
+  const sparkleChars = ['✦', '✧', '·', '✶'];
+
+  for (let i = 0; i < 45; i++) {
+    const s = document.createElement('span');
+    s.className = 'sparkle';
+    s.textContent = sparkleChars[Math.floor(Math.random() * sparkleChars.length)];
+    s.style.left = Math.random() * 100 + 'vw';
+    s.style.top = Math.random() * 100 + 'vh';
+    s.style.fontSize = (8 + Math.random() * 16) + 'px';
+    s.style.animationDuration = (2 + Math.random() * 4) + 's';
+    s.style.animationDelay = (-Math.random() * 5) + 's';
+    sparkleBox.appendChild(s);
+  }
+
+  /* ---------- Confetti ---------- */
+  function burstConfetti() {
+    const colors = ['#ff7eb6', '#ff4d8d', '#c084fc', '#ffd166', '#ffffff'];
+
+    for (let i = 0; i < 90; i++) {
+      const p = document.createElement('div');
+      p.className = 'confetti-piece';
+      p.style.background = colors[Math.floor(Math.random() * colors.length)];
+      p.style.setProperty('--tx', (Math.random() * 700 - 350) + 'px');
+      p.style.setProperty('--ty', (Math.random() * 600 - 250) + 'px');
+      p.style.setProperty('--rot', (Math.random() * 720 - 360) + 'deg');
+      p.style.animationDelay = (Math.random() * 0.15) + 's';
+      document.body.appendChild(p);
+      setTimeout(() => p.remove(), 2100);
+    }
+  }
+
+  /* ---------- Intro / Main ---------- */
+  const intro = document.getElementById('intro');
+  const main = document.getElementById('main');
+  const startBtn = document.getElementById('startBtn');
+  const typeTitle = document.getElementById('typeTitle');
+  const typeText = document.getElementById('typeText');
+
+  let hasTyped = false;
+
+  function typeTextEffect(el, text, speed = 28) {
+    return new Promise((resolve) => {
+      el.textContent = '';
+      const chars = Array.from(text);
+      let i = 0;
+
+      if (!chars.length) {
+        resolve();
+        return;
+      }
+
+      const timer = setInterval(() => {
+        el.textContent += chars[i];
+        i++;
+        if (i >= chars.length) {
+          clearInterval(timer);
+          resolve();
+        }
+      }, speed);
+    });
+  }
+
+  async function startTypewriter() {
+    if (hasTyped) return;
+    hasTyped = true;
+
+    await typeTextEffect(
+      typeTitle,
+      'Happy New Year, Meri Shawtyyy 💖',
+      42
+    );
+
+    await typeTextEffect(
+      typeText,
+      'Naya saal tumhare saath shuru ho raha hai — aur yehi meri sabse badi wish hai. Tum meri smile ka reason ho, meri peace ho, meri favourite person ho.',
+      18
+    );
+  }
+
+  startBtn.addEventListener('click', () => {
+    intro.classList.add('hidden');
+    main.classList.remove('hidden');
+    burstConfetti();
+    startTypewriter();
+  });
+
+  /* ---------- Tabs ---------- */
+  const tabs = document.querySelectorAll('.tab');
+  const panels = document.querySelectorAll('.tab-panel');
+
+  tabs.forEach((tab) => {
+    tab.addEventListener('click', () => {
+      const target = tab.dataset.tab;
+
+      tabs.forEach((t) => t.classList.remove('active'));
+      panels.forEach((p) => p.classList.remove('active'));
+
+      tab.classList.add('active');
+      document.getElementById(target).classList.add('active');
+    });
+  });
+
+  /* ---------- QR-jaisa surprise (pure CSS) ---------- */
+  function buildQR() {
+    const grid = document.getElementById('qrGrid');
+    const size = 21;
+    grid.innerHTML = '';
+
+    function isFinder(r, c, rr, cc) {
+      if (r < rr || r >= rr + 7 || c < cc || c >= cc + 7) return null;
+      const lr = r - rr;
+      const lc = c - cc;
+      const border = lr === 0 || lr === 6 || lc === 0 || lc === 6;
+      const center = lr >= 2 && lr <= 4 && lc >= 2 && lc <= 4;
+      return border || center;
+    }
+
+    function rand(r, c) {
+      const x = Math.sin(r * 12.9898 + c * 78.233 + 1337) * 43758.5453;
+      return x - Math.floor(x);
+    }
+
+    for (let r = 0; r < size; r++) {
+      for (let c = 0; c < size; c++) {
+        let on = false;
+
+        const f1 = isFinder(r, c, 0, 0);
+        const f2 = isFinder(r, c, 0, 14);
+        const f3 = isFinder(r, c, 14, 0);
+
+        if (f1 !== null) on = f1;
+        else if (f2 !== null) on = f2;
+        else if (f3 !== null) on = f3;
+        else {
+          on = rand(r, c) > 0.54;
+
+          if (
+            (r === 7 && c < 8) ||
+            (c === 7 && r < 8) ||
+            (r === 7 && c > 12) ||
+            (c === 13 && r < 8) ||
+            (r === 13 && c < 8) ||
+            (c === 7 && r > 12)
+          ) {
+            on = false;
+          }
+        }
+
+        const cell = document.createElement('div');
+        cell.className = 'qr-cell' + (on ? ' on' : '');
+        grid.appendChild(cell);
+      }
+    }
+  }
+
+  buildQR();
+
+  const qrCard = document.getElementById('qrCard');
+  const surpriseReveal = document.getElementById('surpriseReveal');
+
+  qrCard.addEventListener('click', () => {
+    qrCard.classList.add('opened');
+    surpriseReveal.classList.remove('hidden');
+    burstConfetti();
+
+    setTimeout(() => {
+      surpriseReveal.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }, 150);
+  });
+</script>
+</body>
+</html>
