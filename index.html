@@ -433,6 +433,18 @@
     font-size:.95rem;
   }
 
+  .photo-fallback{
+    margin:22px auto 0;
+    max-width:340px;
+    padding:26px 18px;
+    border-radius:22px;
+    border:2px dashed rgba(255,126,182,.55);
+    background:rgba(255,126,182,.08);
+    color:var(--pink);
+    font-weight:700;
+    line-height:1.6;
+  }
+
   .big-heart{
     width:92px;
     height:92px;
@@ -547,30 +559,17 @@
     <div class="glass section-card">
       <h2>Meri Farmaish 💌</h2>
       <p class="lead">
-        Ye meri farmaish hai..
+        Ye meri farmaish hai — dil se, bina kisi edit ke. 😌
       </p>
 
       <div class="letter-body">
         <p>
-          Kuch Chhoti Chhoti Baatein Jo Main Tujhse Kehna Chahta Hoon 💗
-
-Dekh yrrr, main andar se abhi bhi ek chhota sa baccha hoon. Face se lagta nahi hoon, but hoon main. Jaldi naraz bhi ho jaata hoon aur jaldi maan bhi jaata hoon. Waise tujhe ek short trick batayi thi maine ki mujhe kaise manana hai. Aur haan, ek aur baat, rota bhi bohot hoon main. 🥹
-
-Mujhe achha lagega agar tu mujhe roz subah uthaye, class jaane ke liye bole aur jis din class na jaun, thoda daante bhi. Thoda sa haq jataya kar mujhpar. Kabhi main baat na kar raha hoon toh bolna, “Chal, ab mujhse baat kar.” Aur kabhi bahar jaane ka mann na ho toh apne tareeke se mana lena.
-
-Mujhe hug karna bohot pasand hai, but main kabhi initiate nahi karta because meri fatt ti hai yrrr. 😭 Jab apan milenge aur main sharma raha hounga, toh tu khud hi mujhe hug kar lena. Aur haan, jab bhi milenge, ek hug toh banta hai naaa. 🫂
-
-“Kahan hai tu?”, “Kya kar raha hai?”, “Main tera wait karungi, tu free hokar message karna.” Yeh chhoti chhoti baatein mujhe bohot achhi lagti hain, kasam se yrrr. Mujhe achha lagega agar tu mujhe lekar thodi si possessive ho, thoda haq jataye, meri life mein interest le aur jo bhi tere mann mein ho, mujhse khulkar poochhe.
-
-Aur haan, mujhe teri daily face snaps bohot pasand aayengi. Chalte chalte mera haath pakad lena, baar baar mujhe “I love you” bolna, mere phone se apni pictures click karna aur kabhi kabhi hum dono ki bhi. Waise main pictures click nahi karwata, but tere saath shayad yeh aadat bhi badal jaaye. 🤍
-
-Yeh sab baatein aaj tujhe bata raha hoon, kyunki shayad dobara itni himmat na kar paun. Subah ke 5 baj rahe hain aur literally ro raha hoon main, tere liye yeh sab banate hue. Pata nahi kyun itna emotional ho gaya hoon.
-
-Bas itni si khwahishein hain meri. Tu jaisi hai, mujhe waise hi bohot achhi lagti hai. Baaki tu samajhdaar hai hi, samajh jaayegi. 🥹❤️
-
-And in the end…
-Luvvvvvv youuuuu sooooo muchhhhh babyyyyyyy! 🫶🏻♾️
-Happy New Year Once Again, My Favourite Person. 💗
+          Meri farmaish bas itni si hai ki naya saal tumhare saath shuru ho, aur har naya din
+          tumhari ek chhoti si smile ke saath. Main chahta hoon roz thodi si pagal baatein ho,
+          ek lambi good-night call ho, aur tumhari favourite playlist ke saath ek long drive ho.
+          Koi badi badi cheezein nahi chahiye — bas tumhari smile bina kisi reason ke,
+          har chhoti khushi mein tumhara naam, aur ye promise ki main tumhe hamesha special
+          feel karata rahunga. Bas itna hi. 💗
         </p>
       </div>
     </div>
@@ -640,7 +639,13 @@ Happy New Year Once Again, My Favourite Person. 💗
           Bas tumhari smile banaye rakhna, baaki sab main sambhal lunga. 🥹💗
         </p>
 
-        <img class="surprise-photo" src="shawtyyy.jpeg" alt="Meri Shawtyyy 💗" />
+        <img class="surprise-photo" id="surprisePhoto" alt="Meri Shawtyyy 💗" />
+        <div class="photo-fallback" id="photoFallback" style="display:none;">
+          Photo yahan aani thi 🥹<br>
+          <span style="font-weight:600; font-size:.88rem;">
+            shawtyyy.jpeg ko HTML ke same folder me rakho
+          </span>
+        </div>
         <p class="photo-caption">Meri favourite person 🧿🤍</p>
 
         <div class="big-heart" aria-hidden="true"></div>
@@ -768,6 +773,38 @@ Happy New Year Once Again, My Favourite Person. 💗
       document.getElementById(target).classList.add('active');
     });
   });
+
+  /* ---------- Photo loader with filename fallback ---------- */
+  const photo = document.getElementById('surprisePhoto');
+  const photoFallback = document.getElementById('photoFallback');
+
+  const photoCandidates = [
+    'shawtyyy.jpeg',
+    'shawtyyy.jpg',
+    'shawtyyy.JPG',
+    'shawtyyy.JPEG',
+    'shawtyyy.png',
+    'Shawtyyy.jpeg',
+    'Shawtyyy.jpg',
+    './shawtyyy.jpeg'
+  ];
+
+  let photoIdx = 0;
+
+  function tryLoadPhoto() {
+    if (photoIdx >= photoCandidates.length) {
+      photo.style.display = 'none';
+      photoFallback.style.display = 'block';
+      return;
+    }
+    photo.onerror = () => {
+      photoIdx++;
+      tryLoadPhoto();
+    };
+    photo.src = photoCandidates[photoIdx];
+  }
+
+  tryLoadPhoto();
 
   /* ---------- QR-jaisa surprise (pure CSS) ---------- */
   function buildQR() {
